@@ -2,6 +2,12 @@
 DOMAIN-KEYWORD,javdb
 DOMAIN-KEYWORD,52pokemon
 
+DOMAIN-SUFFIX,themoviedb.org
+DOMAIN-SUFFIX,tmdb.org
+DOMAIN-SUFFIX,imdb.org
+DOMAIN-SUFFIX,thetvdb.org
+DOMAIN-SUFFIX,fanart.tv
+
 DOMAIN-SUFFIX,bks.indevs.in
 DOMAIN-SUFFIX,luvme.indevs.in
 DOMAIN-SUFFIX,immersivetranslate.com
