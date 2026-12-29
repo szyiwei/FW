@@ -1,0 +1,17 @@
+{
+  "name": "WeatherPanel",
+  "localizedNames": { "zh": "天气运动面板", "en": "Weather Panel" },
+  "description": "Real-time temperature, air quality and exercise index widget",
+  "localizedDescriptions": { "zh": "实时气温、空气质量与运动指数小组件", "en": "Real-time temperature, air quality and exercise index widget" },
+  "icon": "cloud.sun",
+  "color": "rgba(10, 132, 255, 1)",
+  "version": "1.0.0",
+  "entry": "index.tsx",
+  "runInApp": true,
+  "permissions": ["location"],
+  "remoteResource": {
+    "url": "https://github.com/szyiwei/FW/tree/main/scripting/WeatherPanel",
+    "hash": "",
+    "autoUpdateInterval": 86400
+  }
+}
