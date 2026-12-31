@@ -99,3 +99,5 @@ DOMAIN,woog.nxog.eu.org
 DOMAIN,wexwp.cc
 DOMAIN,www.wexwp.cc
 DOMAIN,www.2xiaopan.top
+DOMAIN-SUFFIX,argotunnel.com
+IP-CIDR,198.41.192.0/24,no-resolve
