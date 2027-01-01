@@ -13,8 +13,6 @@ DOMAIN-SUFFIX,tailsscale.com
 DOMAIN-SUFFIX,my.microsoftpersonalcontent.com
 DOMAIN-SUFFIX,anime1.me
 DOMAIN-SUFFIX,xperience-app.com
-DOMAIN-SUFFIX,letterboxd.com
-DOMAIN-SUFFIX,trakt.tv
 DOMAIN-SUFFIX,streaming-qobuz-std.akamaized.net
 DOMAIN-KEYWORD,roon
 DOMAIN-SUFFIX,roonlabs.com
@@ -97,3 +95,7 @@ DOMAIN,www.wexwp.cc
 DOMAIN,www.2xiaopan.top
 DOMAIN-SUFFIX,argotunnel.com
 IP-CIDR,198.41.192.0/24,no-resolve
+DOMAIN-SUFFIX,www.bestvideow.com
+DOMAIN-SUFFIX,kcd.idomoo.com
+DOMAIN,koneko-str.musume-h.xyz
+DOMAIN,ask.ash.yt
